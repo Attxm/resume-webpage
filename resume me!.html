@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pattarapol Yungpimay (Atom) — Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0d1117;
+      --bg-section: #161b22;
+      --accent: #00d4a7;
+      --text: #e6edf3;
+      --muted: #8b949e;
+    }
+
+    body {
+      font-family: 'Prompt', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text);
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: var(--bg-section) !important;
+      border-bottom: 1px solid #30363d;
+    }
+    .navbar-brand {
+      color: var(--accent) !important;
+      font-weight: 700;
+    }
+    .nav-link {
+      color: var(--text) !important;
+      transition: color 0.2s;
+    }
+    .nav-link:hover {
+      color: var(--accent) !important;
+    }
+
+    header {
+      text-align: center;
+      padding: 5rem 1rem 3rem;
+      background: linear-gradient(180deg, #11161d 0%, #0d1117 100%);
+    }
+
+    .profile-img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 4px solid var(--accent);
+      box-shadow: 0 0 25px rgba(0, 212, 167, 0.3);
+      object-fit: cover;
+      margin-bottom: 1.2rem;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+    }
+
+    h2.section-title {
+      color: var(--accent);
+      font-weight: 600;
+      border-left: 4px solid var(--accent);
+      padding-left: 10px;
+      margin-bottom: 1rem;
+    }
+
+    section {
+      background-color: var(--bg-section);
+      border-radius: 12px;
+      padding: 2rem;
+      margin: 2rem 0;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .skill {
+      background-color: #21262d;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 0.5rem 1rem;
+      color: var(--accent);
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .skill:hover {
+      background-color: var(--accent);
+      color: #000;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      border-top: 1px solid #30363d;
+      color: var(--muted);
+    }
+
+    a { color: var(--accent); }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <img src="atompicture.jpg" alt="Atom" class="profile-img">
+    <h1>Pattarapol Yungpimay (Atom)</h1>
+    <p>นักศึกษาสาขาเทคโนโลยีดิจิทัลสื่อสารและนวัตกรรม</p><a href="https://www.pim.ac.th/" target="_blank">มหาวิทยาลัยปัญญาภิวัฒน์</a>
+  </header>
+
+  <main class="container">
+
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <p>เป็นนักศึกษาที่สนใจในการพัฒนาเว็บไซต์และการเขียนโปรแกรม มีความกระตือรือร้นในการเรียนรู้เทคโนโลยีใหม่ ๆ เพื่อสร้างสรรค์ผลงานที่เป็นประโยชน์</p>
+    </section>
+
+    <section id="education">
+      <h2 class="section-title">Education</h2>
+      <p><strong>สาขา:</strong> เทคโนโลยีดิจิทัลสื่อสารและนวัตกรรม</p>
+      <p><strong>คณะ:</strong> สถาบันการจัดการปัญญาภิวัฒน์</p>
+      <p><strong>กลุ่มเรียน:</strong> 1.2-1</p>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">Git / GitHub</div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2 class="section-title">Experience</h2>
+      <ul>
+        <li>ยังไม่มีประสบการณ์การทำงานอย่างเป็นทางการ</li>
+        <li>เคยทำโปรเจกต์เกี่ยวกับการสร้างเว็บไซต์พื้นฐาน</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <p><strong>Email:</strong> 6752101043<img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12'><text y='10' font-size='12' font-family='Arial'>@</text></svg>" alt='@' style='vertical-align:middle'/>stu.pim.ac.th</p>
+      <p><strong>Phone:</strong> 099-171-1345</p>
+      <p><strong>Address:</strong> Bangkok, Thailand</p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/Attxm" target="_blank">Attxm</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Pattarapol Yungpimay — Portfolio Page</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
